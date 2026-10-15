@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Upload Resume | ResumeAI</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="stylesheet"
+          href="upload.css">
+
+</head>
+
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+            </div>
+
+            <span>
+                Resume<span class="logo-highlight">AI</span>
+            </span>
+
+        </div>
+
+
+        <nav class="nav-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="#" class="active">
+                Analyze Resume
+            </a>
+
+            <a href="history.html">
+                History
+            </a>
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+        </nav>
+
+
+        <button class="profile-button" type="button" onclick="window.location.href='profile.html'" aria-label="Profile">
+
+            <i class="fa-solid fa-user"></i>
+
+        </button>
+
+    </header>
+
+
+
+    <!-- MAIN -->
+
+    <main class="upload-page">
+
+
+        <!-- PAGE HEADING -->
+
+        <div class="upload-heading">
+
+            <span class="section-label">
+                AI RESUME ANALYZER
+            </span>
+
+            <h1>
+                Analyze Your
+                <span>Resume</span>
+            </h1>
+
+            <p>
+                Upload your resume and let our AI analyze
+                your ATS compatibility, skills, keywords,
+                experience and more.
+            </p>
+
+        </div>
+
+
+
+        <!-- UPLOAD CONTAINER -->
+
+        <section class="upload-container">
+
+
+            <!-- STEP INDICATOR -->
+
+            <div class="upload-steps">
+
+                <div class="upload-step active">
+
+                    <div class="step-circle">
+                        1
+                    </div>
+
+                    <span>
+                        Upload
+                    </span>
+
+                </div>
+
+
+                <div class="step-connector"></div>
+
+
+                <div class="upload-step">
+
+                    <div class="step-circle">
+                        2
+                    </div>
+
+                    <span>
+                        AI Analysis
+                    </span>
+
+                </div>
+
+
+                <div class="step-connector"></div>
+
+
+                <div class="upload-step">
+
+                    <div class="step-circle">
+                        3
+                    </div>
+
+                    <span>
+                        Results
+                    </span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- STATUS / ERROR BANNER -->
+
+            <div class="upload-alert" id="uploadAlert" role="alert" aria-live="polite"></div>
+
+
+            <!-- DROP ZONE -->
+
+            <div class="drop-zone"
+                 id="dropZone">
+
+                <input
+                    type="file"
+                    id="resumeInput"
+                    accept=".pdf,application/pdf"
+                    hidden
+                >
+
+
+                <div class="upload-icon">
+
+                    <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                </div>
+
+
+                <h2>
+                    Drop your resume here
+                </h2>
+
+
+                <p>
+                    or click to browse your computer
+                </p>
+
+
+                <span class="file-types">
+                    PDF only
+                    • Maximum 10MB
+                </span>
+
+
+                <button
+                    type="button"
+                    class="primary-btn browse-btn"
+                    id="browseBtn">
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                    Choose Resume
+
+                </button>
+
+            </div>
+
+
+
+            <!-- FILE PREVIEW -->
+
+            <div class="file-preview"
+                 id="filePreview">
+
+
+                <div class="file-icon">
+
+                    <i class="fa-solid fa-file-pdf"></i>
+
+                </div>
+
+
+                <div class="file-information">
+
+                    <strong id="fileName">
+                        Resume.pdf
+                    </strong>
+
+                    <span id="fileSize">
+                        0 MB
+                    </span>
+
+
+                    <div class="progress-container">
+
+                        <div
+                            class="progress-bar"
+                            id="progressBar">
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <button
+                    class="remove-file"
+                    id="removeFile">
+
+                    <i class="fa-solid fa-trash"></i>
+
+                </button>
+
+            </div>
+
+
+
+            <!-- ANALYSIS OPTIONS -->
+
+            <div class="analysis-options">
+
+                <h3>
+                    What do you want to analyze?
+                </h3>
+
+
+                <div class="options-grid">
+
+
+                    <label class="analysis-option">
+
+                        <input
+                            type="checkbox"
+                            checked>
+
+                        <span class="custom-checkbox">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                ATS Compatibility
+                            </strong>
+
+                            <small>
+                                Check ATS score
+                            </small>
+
+                        </div>
+
+                    </label>
+
+
+
+                    <label class="analysis-option">
+
+                        <input
+                            type="checkbox"
+                            checked>
+
+                        <span class="custom-checkbox">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Skills Analysis
+                            </strong>
+
+                            <small>
+                                Find strengths & gaps
+                            </small>
+
+                        </div>
+
+                    </label>
+
+
+
+                    <label class="analysis-option">
+
+                        <input
+                            type="checkbox"
+                            checked>
+
+                        <span class="custom-checkbox">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Keyword Analysis
+                            </strong>
+
+                            <small>
+                                Find missing keywords
+                            </small>
+
+                        </div>
+
+                    </label>
+
+
+
+                    <label class="analysis-option">
+
+                        <input
+                            type="checkbox"
+                            checked>
+
+                        <span class="custom-checkbox">
+                            <i class="fa-solid fa-check"></i>
+                        </span>
+
+                        <div>
+
+                            <strong>
+                                Job Match
+                            </strong>
+
+                            <small>
+                                Match with job roles
+                            </small>
+
+                        </div>
+
+                    </label>
+
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ANALYZE BUTTON -->
+
+            <button
+                type="button"
+                class="primary-btn analyze-btn"
+                id="analyzeBtn"
+                disabled>
+
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                Analyze Resume
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </button>
+
+
+            <p class="security-note">
+
+                <i class="fa-solid fa-lock"></i>
+
+                Your resume is securely processed and
+                protected.
+
+            </p>
+
+        </section>
+
+
+        <!-- INFORMATION CARDS -->
+
+        <section class="upload-info">
+
+
+            <div class="info-card">
+
+                <div class="info-icon">
+
+                    <i class="fa-solid fa-brain"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        AI-Powered Analysis
+                    </h3>
+
+                    <p>
+                        Our AI evaluates your resume against
+                        modern recruitment standards.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-card">
+
+                <div class="info-icon">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Secure & Private
+                    </h3>
+
+                    <p>
+                        Your resume is securely processed
+                        and your information remains private.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="info-card">
+
+                <div class="info-icon">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                </div>
+
+                <div>
+
+                    <h3>
+                        Detailed Report
+                    </h3>
+
+                    <p>
+                        Receive actionable insights and
+                        recommendations to improve your resume.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="api.js"></script>
+    <script src="upload.js"></script>
+
+</body>
+
+</html>

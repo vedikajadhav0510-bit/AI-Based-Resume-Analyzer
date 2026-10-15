@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Profile | ResumeAI</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Existing Global CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+    <!-- Profile CSS -->
+    <link rel="stylesheet"
+          href="profile.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+                </div>
+
+                <span>
+                    Resume<span class="logo-highlight">AI</span>
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <span class="nav-title">
+                MAIN
+            </span>
+
+            <a href="dashboard.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a href="upload.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                <span>
+                    Analyze Resume
+                </span>
+
+            </a>
+
+
+            <a href="history.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                <span>
+                    Resume History
+                </span>
+
+            </a>
+
+
+            <span class="nav-title">
+                ACCOUNT
+            </span>
+
+
+            <a href="profile.html"
+               class="sidebar-link active">
+
+                <i class="fa-solid fa-user"></i>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a href="settings.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-gear"></i>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR BOTTOM -->
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <div class="upgrade-icon">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                </div>
+
+                <strong>
+                    Upgrade to Pro
+                </strong>
+
+                <p>
+                    Unlock advanced AI analysis.
+                </p>
+
+                <button>
+                    Upgrade
+                </button>
+
+            </div>
+
+
+            <button class="logout-btn">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOPBAR -->
+
+        <header class="dashboard-topbar">
+
+            <div>
+
+                <button class="sidebar-toggle">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+
+                <div class="dashboard-title">
+
+                    <span class="section-label">
+                        ACCOUNT
+                    </span>
+
+                    <h1>
+                        My Profile 👤
+                    </h1>
+
+                    <p>
+                        Manage your personal information and career profile.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+                <button class="notification-btn">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="user-profile">
+
+                    <div class="user-avatar">
+                        V
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Vedika
+                        </strong>
+
+                        <small>
+                            Job Seeker
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =========================================
+             PROFILE CONTENT
+        ========================================== -->
+
+        <section class="profile-page">
+
+
+            <!-- PROFILE HEADER -->
+
+            <div class="profile-header-card">
+
+                <div class="profile-avatar-large">
+
+                    V
+
+                    <button class="avatar-edit">
+
+                        <i class="fa-solid fa-camera"></i>
+
+                    </button>
+
+                </div>
+
+
+                <div class="profile-header-info">
+
+                    <h2>
+                        Vedika Jadhav
+                    </h2>
+
+                    <p>
+                        Aspiring Business / Data Analyst
+                    </p>
+
+                    <span>
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        Maharashtra, India
+
+                    </span>
+
+                </div>
+
+
+                <button class="edit-profile-btn">
+
+                    <i class="fa-solid fa-pen"></i>
+
+                    Edit Profile
+
+                </button>
+
+            </div>
+
+
+
+            <!-- PROFILE GRID -->
+
+            <div class="profile-grid">
+
+
+                <!-- PERSONAL INFORMATION -->
+
+                <div class="profile-card">
+
+                    <div class="profile-card-heading">
+
+                        <div>
+
+                            <h3>
+                                Personal Information
+                            </h3>
+
+                            <p>
+                                Your basic profile details
+                            </p>
+
+                        </div>
+
+                        <i class="fa-solid fa-user"></i>
+
+                    </div>
+
+
+                    <div class="profile-fields">
+
+
+                        <div class="profile-field">
+
+                            <label>
+                                Full Name
+                            </label>
+
+                            <div class="field-value">
+                                Vedika Jadhav
+                            </div>
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>
+                                Email Address
+                            </label>
+
+                            <div class="field-value">
+                                vedika@example.com
+                            </div>
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>
+                                Phone Number
+                            </label>
+
+                            <div class="field-value">
+                                +91 XXXXX XXXXX
+                            </div>
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>
+                                Location
+                            </label>
+
+                            <div class="field-value">
+                                Maharashtra, India
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- CAREER INFORMATION -->
+
+                <div class="profile-card">
+
+                    <div class="profile-card-heading">
+
+                        <div>
+
+                            <h3>
+                                Career Profile
+                            </h3>
+
+                            <p>
+                                Your career preferences
+                            </p>
+
+                        </div>
+
+                        <i class="fa-solid fa-briefcase"></i>
+
+                    </div>
+
+
+                    <div class="profile-fields">
+
+
+                        <div class="profile-field">
+
+                            <label>
+                                Target Role
+                            </label>
+
+                            <div class="field-value">
+                                Business Analyst
+                            </div>
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>
+                                Experience Level
+                            </label>
+
+                            <div class="field-value">
+                                Fresher
+                            </div>
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>
+                                Education
+                            </label>
+
+                            <div class="field-value">
+                                BSc Computer Science
+                            </div>
+
+                        </div>
+
+
+                        <div class="profile-field">
+
+                            <label>
+                                Preferred Industry
+                            </label>
+
+                            <div class="field-value">
+                                Information Technology
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- SKILLS -->
+
+            <div class="profile-card skills-card">
+
+                <div class="profile-card-heading">
+
+                    <div>
+
+                        <h3>
+                            Skills
+                        </h3>
+
+                        <p>
+                            Skills detected from your resume
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-code"></i>
+
+                </div>
+
+
+                <div class="skills-list">
+
+                    <span>Excel</span>
+
+                    <span>SQL</span>
+
+                    <span>Power BI</span>
+
+                    <span>Python</span>
+
+                    <span>Data Analysis</span>
+
+                    <span>Business Analysis</span>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- PROFILE STATISTICS -->
+
+            <div class="profile-statistics">
+
+
+                <div class="profile-stat">
+
+                    <i class="fa-solid fa-file-lines"></i>
+
+                    <div>
+
+                        <span>
+                            Resumes Analyzed
+                        </span>
+
+                        <strong>
+                            12
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="profile-stat">
+
+                    <i class="fa-solid fa-chart-line"></i>
+
+                    <div>
+
+                        <span>
+                            Average ATS Score
+                        </span>
+
+                        <strong>
+                            83
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="profile-stat">
+
+                    <i class="fa-solid fa-ranking-star"></i>
+
+                    <div>
+
+                        <span>
+                            Best Score
+                        </span>
+
+                        <strong>
+                            91
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 ResumeAI
+            </span>
+
+            <span>
+                AI-powered career intelligence
+            </span>
+
+        </footer>
+
+
+    </main>
+
+</div>
+
+
+</body>
+
+</html>

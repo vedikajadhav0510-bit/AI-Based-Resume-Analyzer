@@ -1,0 +1,476 @@
+/* =========================================
+   RESUMEAI - SETTINGS PAGE
+========================================= */
+
+.settings-page {
+    max-width: 1050px;
+    margin: auto;
+    padding: 35px 30px 80px;
+}
+
+/* =========================================
+   SETTINGS HEADER
+========================================= */
+
+.settings-heading {
+    margin-bottom: 30px;
+}
+
+.settings-heading h1 {
+    font-size: 32px;
+    margin: 8px 0;
+    letter-spacing: -1px;
+}
+
+.settings-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+
+/* =========================================
+   SETTINGS LAYOUT
+========================================= */
+
+.settings-layout {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 25px;
+}
+
+
+/* =========================================
+   SETTINGS NAVIGATION
+========================================= */
+
+.settings-menu {
+    padding: 12px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    border:
+        1px solid rgba(255,255,255,0.07);
+
+    height: fit-content;
+}
+
+.settings-menu button {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px 14px;
+
+    margin-bottom: 5px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: transparent;
+
+    color: var(--muted);
+
+    text-align: left;
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition: 0.25s ease;
+}
+
+.settings-menu button:hover {
+    background:
+        rgba(139,92,246,0.08);
+
+    color: white;
+}
+
+.settings-menu button.active {
+    background:
+        rgba(139,92,246,0.14);
+
+    color: white;
+
+    box-shadow:
+        inset 3px 0 0 #a78bfa;
+}
+
+.settings-menu i {
+    width: 18px;
+
+    color: #a78bfa;
+}
+
+
+/* =========================================
+   SETTINGS CONTENT
+========================================= */
+
+.settings-content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.settings-section {
+    padding: 25px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    border:
+        1px solid rgba(255,255,255,0.07);
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,0.15);
+}
+
+.settings-section h2 {
+    font-size: 16px;
+
+    margin-bottom: 5px;
+}
+
+.settings-section > p {
+    color: var(--muted);
+
+    font-size: 11px;
+
+    margin-bottom: 22px;
+}
+
+
+/* =========================================
+   SETTING ROW
+========================================= */
+
+.setting-row {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 17px 0;
+
+    border-bottom:
+        1px solid rgba(255,255,255,0.06);
+}
+
+.setting-row:last-child {
+    border-bottom: none;
+}
+
+.setting-info strong {
+    display: block;
+
+    font-size: 12px;
+
+    margin-bottom: 5px;
+}
+
+.setting-info span {
+    color: var(--muted);
+
+    font-size: 10px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   SELECT
+========================================= */
+
+.setting-select {
+    min-width: 150px;
+
+    padding: 10px 12px;
+
+    border-radius: 9px;
+
+    border:
+        1px solid rgba(255,255,255,0.1);
+
+    background:
+        rgba(255,255,255,0.05);
+
+    color: white;
+
+    outline: none;
+
+    font-size: 11px;
+}
+
+.setting-select option {
+    background: #17152a;
+    color: white;
+}
+
+
+/* =========================================
+   TOGGLE SWITCH
+========================================= */
+
+.toggle {
+    position: relative;
+
+    width: 42px;
+    height: 23px;
+
+    flex-shrink: 0;
+}
+
+.toggle input {
+    display: none;
+}
+
+.toggle-slider {
+    position: absolute;
+
+    inset: 0;
+
+    border-radius: 30px;
+
+    background:
+        rgba(255,255,255,0.12);
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.toggle-slider::before {
+    content: "";
+
+    position: absolute;
+
+    width: 17px;
+    height: 17px;
+
+    left: 3px;
+    top: 3px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    transition: 0.3s;
+}
+
+.toggle input:checked + .toggle-slider {
+    background:
+        var(--gradient);
+}
+
+.toggle input:checked + .toggle-slider::before {
+    transform: translateX(19px);
+}
+
+
+/* =========================================
+   BUTTONS
+========================================= */
+
+.settings-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 22px;
+}
+
+.settings-btn {
+    padding: 10px 17px;
+
+    border-radius: 9px;
+
+    border: none;
+
+    font-size: 11px;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.save-settings {
+    background: var(--gradient);
+
+    color: white;
+
+    box-shadow:
+        0 8px 25px rgba(139,92,246,0.2);
+}
+
+.save-settings:hover {
+    transform: translateY(-2px);
+}
+
+.reset-settings {
+    background:
+        rgba(255,255,255,0.06);
+
+    color: var(--muted);
+
+    border:
+        1px solid rgba(255,255,255,0.08);
+}
+
+.reset-settings:hover {
+    color: white;
+}
+
+
+/* =========================================
+   DANGER ZONE
+========================================= */
+
+.danger-zone {
+    border-color:
+        rgba(239,68,68,0.2);
+}
+
+.danger-zone h2 {
+    color: #f87171;
+}
+
+.danger-btn {
+    padding: 10px 16px;
+
+    border-radius: 9px;
+
+    border:
+        1px solid rgba(239,68,68,0.25);
+
+    background:
+        rgba(239,68,68,0.08);
+
+    color: #f87171;
+
+    font-size: 11px;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.danger-btn:hover {
+    background:
+        rgba(239,68,68,0.15);
+}
+
+
+/* =========================================
+   SAVE MESSAGE
+========================================= */
+
+.save-message {
+    display: none;
+
+    margin-top: 15px;
+
+    padding: 10px 12px;
+
+    border-radius: 8px;
+
+    background:
+        rgba(74,222,128,0.08);
+
+    border:
+        1px solid rgba(74,222,128,0.15);
+
+    color: #4ade80;
+
+    font-size: 10px;
+
+    text-align: center;
+}
+
+.save-message.show {
+    display: block;
+
+    animation:
+        settingsMessage 0.3s ease;
+}
+
+@keyframes settingsMessage {
+
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+
+    .settings-page {
+        padding:
+            30px 20px 60px;
+    }
+
+    .settings-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-menu {
+        display: flex;
+
+        overflow-x: auto;
+
+        gap: 5px;
+    }
+
+    .settings-menu button {
+        width: auto;
+
+        min-width: max-content;
+
+        margin: 0;
+    }
+
+}
+
+
+@media (max-width: 550px) {
+
+    .settings-section {
+        padding: 20px;
+    }
+
+    .setting-row {
+        align-items: flex-start;
+    }
+
+    .setting-select {
+        min-width: 120px;
+    }
+
+    .settings-heading h1 {
+        font-size: 27px;
+    }
+
+}

@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>ResumeAI - Job Match</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+
+<body class="job-match-page">
+
+
+<div class="dashboard-layout">
+
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="sidebar">
+
+        <div class="sidebar-logo">
+
+            <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+            <span>Resume<span class="logo-ai">AI</span></span>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Dashboard</span>
+
+            </a>
+
+
+            <a href="upload.html">
+
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                <span>Analyze Resume</span>
+
+            </a>
+
+
+            <a href="job-match.html"
+               class="active">
+
+                <i class="fa-solid fa-bullseye"></i>
+
+                <span>Job Match</span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR BOTTOM -->
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html"
+               class="logout-link">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                <span>Logout</span>
+
+            </a>
+
+
+            <div class="sidebar-profile">
+
+                <div class="profile-avatar">
+                    RU
+                </div>
+
+                <div class="profile-details">
+
+                    <strong>
+                        Resume User
+                    </strong>
+
+                    <small>
+                        ResumeAI Account
+                    </small>
+
+                </div>
+
+                <i class="fa-solid fa-chevron-down profile-arrow"></i>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main class="dashboard-main job-match-main">
+
+
+        <!-- =====================================
+             PAGE HEADER
+        ===================================== -->
+
+        <header class="job-match-page-header">
+
+            <div class="job-match-header-left">
+
+                <div class="job-match-breadcrumb">
+
+                    <span>
+                        ResumeAI
+                    </span>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                    <span>
+                        Job Match
+                    </span>
+
+                </div>
+
+
+                <div class="job-match-title-row">
+
+                    <div class="job-match-title-icon">
+
+                        <i class="fa-solid fa-bullseye"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h1>
+                            Job Description Match
+                        </h1>
+
+                        <p>
+                            Discover how closely your resume aligns with your target role.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="job-match-ai-badge">
+
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                <span>
+                    AI Powered
+                </span>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =====================================
+             RESULTS
+        ===================================== -->
+
+        <section
+            id="jobMatchResults"
+            class="job-match-results"
+            style="display:none;">
+
+
+            <!-- =================================
+                 SCORE CARD
+            ================================= -->
+
+            <div class="dashboard-card match-score-card">
+
+                <div class="score-card-content">
+
+                    <div class="score-card-left">
+
+                        <span class="score-eyebrow">
+                            COMPATIBILITY ANALYSIS
+                        </span>
+
+                        <h2>
+                            Job Match Score
+                        </h2>
+
+                        <p>
+                            How closely your resume matches this job
+                        </p>
+
+                    </div>
+
+
+                    <div class="score-circle-wrapper">
+
+                        <div
+                            id="matchScore"
+                            class="large-match-score">
+
+                            0%
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="score-card-right">
+
+                        <strong>
+                            Resume Compatibility
+                        </strong>
+
+                        <p>
+                            Based on the skills detected in your resume
+                            and the requirements found in the job description.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 MATCHED + MISSING SKILLS
+            ================================= -->
+
+            <div class="skill-results-grid">
+
+
+                <!-- MATCHED SKILLS -->
+
+                <div class="dashboard-card skill-result-card matched-card">
+
+                    <div class="skill-card-header">
+
+                        <div class="skill-card-icon matched-icon">
+
+                            <i class="fa-solid fa-check"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Matched Skills
+                            </h3>
+
+                            <p>
+                                Skills found in both your resume and the job description
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="matchedSkills"
+                        class="skill-tags">
+
+                    </div>
+
+
+                    <div class="skill-card-decoration">
+
+                        <i class="fa-solid fa-award"></i>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- MISSING SKILLS -->
+
+                <div class="dashboard-card skill-result-card missing-card">
+
+                    <div class="skill-card-header">
+
+                        <div class="skill-card-icon missing-icon">
+
+                            <i class="fa-solid fa-exclamation"></i>
+
+                        </div>
+
+
+                        <div>
+
+                            <h3>
+                                Missing Skills
+                            </h3>
+
+                            <p>
+                                Skills required by the job but not detected in your resume
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        id="missingSkills"
+                        class="skill-tags">
+
+                    </div>
+
+
+                    <div class="skill-card-decoration">
+
+                        <i class="fa-solid fa-clipboard-list"></i>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 DETECTED JOB REQUIREMENTS
+            ================================= -->
+
+            <div class="dashboard-card requirements-card">
+
+                <div class="skill-card-header">
+
+                    <div class="skill-card-icon requirements-icon">
+
+                        <i class="fa-solid fa-clipboard"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+                            Detected Job Requirements
+                        </h3>
+
+                        <p>
+                            Skills identified from the job description
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="jobSkills"
+                    class="skill-tags">
+
+                </div>
+
+
+                <div class="requirements-decoration">
+
+                    <i class="fa-solid fa-briefcase"></i>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =================================
+                 AI RECOMMENDATIONS
+            ================================= -->
+
+            <div class="dashboard-card recommendations-card">
+
+                <div class="recommendations-header">
+
+                    <div class="skill-card-icon recommendations-icon">
+
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <span class="recommendations-eyebrow">
+                            PERSONALIZED AI INSIGHTS
+                        </span>
+
+                        <h3>
+                            AI Recommendations
+                        </h3>
+
+                        <p>
+                            Personalized suggestions to improve your resume for this role.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="recommendationsList"
+                    class="recommendations-list">
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =====================================
+             JOB DESCRIPTION INPUT
+        ===================================== -->
+
+        <section class="dashboard-card job-description-card">
+
+
+            <div class="job-description-header">
+
+                <div class="job-description-title">
+
+                    <div class="section-icon purple">
+
+                        <i class="fa-regular fa-file-lines"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h3>
+                            Paste Job Description
+                        </h3>
+
+                        <p>
+                            Enter the job description you want to compare with your resume.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <textarea
+                id="jobDescription"
+                class="job-description-input"
+                placeholder="Paste the complete job description here...
+
+Example:
+We are looking for a Data Analyst with experience in Python, SQL, Excel, Power BI, Pandas and Statistics."
+                rows="10"></textarea>
+
+
+            <div class="job-match-actions">
+
+                <button
+                    id="matchJobBtn"
+                    class="primary-btn">
+
+                    <i class="fa-solid fa-magnifying-glass-chart"></i>
+
+                    Match My Resume
+
+                </button>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =====================================
+             FOOTER
+        ===================================== -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 ResumeAI
+            </span>
+
+            <span>
+                AI-powered career intelligence
+            </span>
+
+        </footer>
+
+
+    </main>
+
+</div>
+
+
+<script src="api.js"></script>
+<script src="job-match.js"></script>
+
+</body>
+
+</html>

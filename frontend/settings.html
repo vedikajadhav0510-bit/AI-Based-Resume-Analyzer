@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="settings.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Settings | ResumeAI</title>
+
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <!-- Global CSS -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+
+    <!-- Settings CSS -->
+
+    <link rel="stylesheet"
+          href="settings.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+
+<div class="dashboard-layout">
+
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+
+        <!-- LOGO -->
+
+        <div class="sidebar-logo">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                </div>
+
+                <span>
+
+                    Resume<span class="logo-highlight">AI</span>
+
+                </span>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="sidebar-nav">
+
+
+            <span class="nav-title">
+                MAIN
+            </span>
+
+
+            <a href="dashboard.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+
+            <a href="upload.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                <span>
+                    Analyze Resume
+                </span>
+
+            </a>
+
+
+
+            <a href="history.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                <span>
+                    Resume History
+                </span>
+
+            </a>
+
+
+
+            <span class="nav-title">
+                ACCOUNT
+            </span>
+
+
+
+            <a href="profile.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-user"></i>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+
+            <a href="settings.html"
+               class="sidebar-link active">
+
+                <i class="fa-solid fa-gear"></i>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+
+        </nav>
+
+
+
+        <!-- =========================================
+             SIDEBAR BOTTOM
+        ========================================== -->
+
+        <div class="sidebar-bottom">
+
+
+            <div class="upgrade-card">
+
+
+                <div class="upgrade-icon">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                </div>
+
+
+                <strong>
+                    Upgrade to Pro
+                </strong>
+
+
+                <p>
+                    Unlock advanced AI analysis.
+                </p>
+
+
+                <button>
+                    Upgrade
+                </button>
+
+
+            </div>
+
+
+
+            <button class="logout-btn"
+                    id="logoutBtn">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </button>
+
+
+        </div>
+
+
+    </aside>
+
+
+
+    <!-- =========================================
+         MAIN CONTENT
+    ========================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- =========================================
+             TOPBAR
+        ========================================== -->
+
+        <header class="dashboard-topbar">
+
+
+            <div>
+
+
+                <button class="sidebar-toggle"
+                        id="sidebarToggle">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+
+
+                <div class="dashboard-title">
+
+
+                    <span class="section-label">
+                        ACCOUNT SETTINGS
+                    </span>
+
+
+                    <h1>
+                        Settings ⚙️
+                    </h1>
+
+
+                    <p>
+                        Manage your account preferences and ResumeAI experience.
+                    </p>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- TOPBAR RIGHT -->
+
+            <div class="topbar-actions">
+
+
+                <button class="notification-btn">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+
+                <div class="user-profile">
+
+
+                    <div class="user-avatar">
+                        V
+                    </div>
+
+
+                    <div>
+
+                        <strong>
+                            Vedika
+                        </strong>
+
+                        <small>
+                            Job Seeker
+                        </small>
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+        </header>
+
+
+
+        <!-- =========================================
+             SETTINGS CONTENT
+        ========================================== -->
+
+        <section class="settings-page">
+
+
+
+            <!-- =====================================
+                 ACCOUNT SETTINGS
+            ====================================== -->
+
+            <div class="settings-card">
+
+
+                <div class="settings-card-header">
+
+
+                    <div class="settings-heading-icon purple-icon">
+
+                        <i class="fa-solid fa-user"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h2>
+                            Account
+                        </h2>
+
+                        <p>
+                            Manage your account information.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="settings-row">
+
+
+                    <div class="settings-row-info">
+
+                        <strong>
+                            Email Address
+                        </strong>
+
+                        <span>
+                            vedika@example.com
+                        </span>
+
+                    </div>
+
+
+                    <button class="settings-action">
+                        Change
+                    </button>
+
+
+                </div>
+
+
+
+                <div class="settings-row">
+
+
+                    <div class="settings-row-info">
+
+                        <strong>
+                            Password
+                        </strong>
+
+                        <span>
+                            Last changed recently
+                        </span>
+
+                    </div>
+
+
+                    <button class="settings-action">
+                        Change Password
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 NOTIFICATIONS
+            ====================================== -->
+
+            <div class="settings-card">
+
+
+                <div class="settings-card-header">
+
+
+                    <div class="settings-heading-icon blue-icon">
+
+                        <i class="fa-solid fa-bell"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h2>
+                            Notifications
+                        </h2>
+
+                        <p>
+                            Choose what notifications you receive.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- ANALYSIS COMPLETE -->
+
+                <div class="settings-row">
+
+
+                    <div class="settings-row-info">
+
+                        <strong>
+                            Analysis Complete
+                        </strong>
+
+                        <span>
+                            Notify me when resume analysis is finished.
+                        </span>
+
+                    </div>
+
+
+                    <label class="toggle">
+
+                        <input type="checkbox"
+                               id="analysisNotification"
+                               checked>
+
+                        <span class="toggle-slider"></span>
+
+                    </label>
+
+
+                </div>
+
+
+
+                <!-- IMPROVEMENT TIPS -->
+
+                <div class="settings-row">
+
+
+                    <div class="settings-row-info">
+
+                        <strong>
+                            Resume Improvement Tips
+                        </strong>
+
+                        <span>
+                            Receive suggestions to improve your resume.
+                        </span>
+
+                    </div>
+
+
+                    <label class="toggle">
+
+                        <input type="checkbox"
+                               id="tipsNotification"
+                               checked>
+
+                        <span class="toggle-slider"></span>
+
+                    </label>
+
+
+                </div>
+
+
+
+                <!-- PRODUCT UPDATES -->
+
+                <div class="settings-row">
+
+
+                    <div class="settings-row-info">
+
+                        <strong>
+                            Product Updates
+                        </strong>
+
+                        <span>
+                            Get updates about new ResumeAI features.
+                        </span>
+
+                    </div>
+
+
+                    <label class="toggle">
+
+                        <input type="checkbox"
+                               id="productNotification">
+
+                        <span class="toggle-slider"></span>
+
+                    </label>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 APPEARANCE
+            ====================================== -->
+
+            <div class="settings-card">
+
+
+                <div class="settings-card-header">
+
+
+                    <div class="settings-heading-icon pink-icon">
+
+                        <i class="fa-solid fa-palette"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h2>
+                            Appearance
+                        </h2>
+
+                        <p>
+                            Customize how ResumeAI looks.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="settings-row">
+
+
+                    <div class="settings-row-info">
+
+                        <strong>
+                            Dark Mode
+                        </strong>
+
+                        <span>
+                            Use the dark ResumeAI interface.
+                        </span>
+
+                    </div>
+
+
+                    <label class="toggle">
+
+                        <input type="checkbox"
+                               id="darkMode"
+                               checked>
+
+                        <span class="toggle-slider"></span>
+
+                    </label>
+
+
+                </div>
+
+
+
+                <div class="theme-options">
+
+
+                    <button class="theme-option active"
+                            data-theme="dark">
+
+                        <i class="fa-solid fa-moon"></i>
+
+                        <span>
+                            Dark
+                        </span>
+
+                    </button>
+
+
+                    <button class="theme-option"
+                            data-theme="light">
+
+                        <i class="fa-solid fa-sun"></i>
+
+                        <span>
+                            Light
+                        </span>
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 PRIVACY
+            ====================================== -->
+
+            <div class="settings-card">
+
+
+                <div class="settings-card-header">
+
+
+                    <div class="settings-heading-icon green-icon">
+
+                        <i class="fa-solid fa-shield-halved"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h2>
+                            Privacy & Security
+                        </h2>
+
+                        <p>
+                            Control how your resume data is handled.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="settings-row">
+
+
+                    <div class="settings-row-info">
+
+                        <strong>
+                            Resume Privacy
+                        </strong>
+
+                        <span>
+                            Keep your uploaded resumes private.
+                        </span>
+
+                    </div>
+
+
+                    <label class="toggle">
+
+                        <input type="checkbox"
+                               id="resumePrivacy"
+                               checked>
+
+                        <span class="toggle-slider"></span>
+
+                    </label>
+
+
+                </div>
+
+
+
+                <div class="settings-row">
+
+
+                    <div class="settings-row-info">
+
+                        <strong>
+                            Secure Processing
+                        </strong>
+
+                        <span>
+                            Process uploaded resumes securely.
+                        </span>
+
+                    </div>
+
+
+                    <div class="security-status">
+
+                        <i class="fa-solid fa-circle-check"></i>
+
+                        Enabled
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 DATA MANAGEMENT
+            ====================================== -->
+
+            <div class="settings-card danger-card">
+
+
+                <div class="settings-card-header">
+
+
+                    <div class="settings-heading-icon red-icon">
+
+                        <i class="fa-solid fa-database"></i>
+
+                    </div>
+
+
+                    <div>
+
+                        <h2>
+                            Data Management
+                        </h2>
+
+                        <p>
+                            Manage your ResumeAI data.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <div class="settings-row">
+
+
+                    <div class="settings-row-info">
+
+                        <strong>
+                            Delete Analysis History
+                        </strong>
+
+                        <span>
+                            Permanently remove your previous resume analyses.
+                        </span>
+
+                    </div>
+
+
+                    <button class="danger-btn"
+                            id="deleteHistoryBtn">
+
+                        <i class="fa-solid fa-trash"></i>
+
+                        Delete
+
+                    </button>
+
+
+                </div>
+
+
+
+                <div class="settings-row">
+
+
+                    <div class="settings-row-info">
+
+                        <strong>
+                            Delete Account
+                        </strong>
+
+                        <span>
+                            Permanently delete your ResumeAI account.
+                        </span>
+
+                    </div>
+
+
+                    <button class="danger-btn"
+                            id="deleteAccountBtn">
+
+                        Delete Account
+
+                    </button>
+
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 SAVE BUTTON
+            ====================================== -->
+
+            <div class="settings-save-area">
+
+
+                <span id="saveMessage">
+
+                    All changes are automatically saved.
+
+                </span>
+
+
+                <button class="save-settings-btn"
+                        id="saveSettingsBtn">
+
+                    <i class="fa-solid fa-check"></i>
+
+                    Save Changes
+
+                </button>
+
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =========================================
+             FOOTER
+        ========================================== -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 ResumeAI
+            </span>
+
+            <span>
+                AI-powered career intelligence
+            </span>
+
+        </footer>
+
+
+    </main>
+
+
+</div>
+
+
+
+<!-- SETTINGS JAVASCRIPT -->
+
+<script src="settings.js"></script>
+
+
+</body>
+
+</html>

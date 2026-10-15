@@ -1,0 +1,798 @@
+/* =========================================
+   UPLOAD PAGE
+========================================= */
+
+.upload-page {
+    max-width: 1000px;
+
+    margin: auto;
+
+    padding:
+        60px 25px 100px;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.upload-heading {
+    text-align: center;
+
+    max-width: 650px;
+
+    margin:
+        0 auto 45px;
+}
+
+.upload-heading h1 {
+    font-size:
+        clamp(38px, 5vw, 55px);
+
+    letter-spacing: -2px;
+
+    margin-top: 12px;
+}
+
+.upload-heading h1 span {
+    background:
+        linear-gradient(
+            90deg,
+            #a78bfa,
+            #60a5fa
+        );
+
+    -webkit-background-clip: text;
+
+    background-clip: text;
+
+    color: transparent;
+}
+
+.upload-heading p {
+    color: var(--muted);
+
+    line-height: 1.7;
+
+    font-size: 14px;
+
+    margin-top: 15px;
+}
+
+
+/* =========================================
+   UPLOAD CONTAINER
+========================================= */
+
+.upload-container {
+
+    padding: 35px;
+
+    border-radius: 22px;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    border:
+        1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(20px);
+
+    box-shadow:
+        0 30px 80px rgba(0,0,0,0.25);
+}
+
+
+/* =========================================
+   STEPS
+========================================= */
+
+.upload-steps {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 35px;
+}
+
+.upload-step {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: #676b85;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+.upload-step.active {
+    color: white;
+}
+
+.step-circle {
+
+    width: 30px;
+    height: 30px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background:
+        rgba(255,255,255,0.06);
+
+    border:
+        1px solid rgba(255,255,255,0.1);
+}
+
+.upload-step.active .step-circle {
+
+    background:
+        var(--gradient);
+
+    border-color: transparent;
+
+    box-shadow:
+        0 0 20px rgba(139,92,246,0.25);
+}
+
+.step-connector {
+
+    width: 80px;
+
+    height: 1px;
+
+    background:
+        rgba(255,255,255,0.1);
+
+    margin:
+        0 12px;
+}
+
+
+/* =========================================
+   DROP ZONE
+========================================= */
+
+.drop-zone {
+
+    border:
+        1px dashed rgba(139,92,246,0.4);
+
+    border-radius: 18px;
+
+    padding:
+        55px 30px;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(139,92,246,0.08),
+            transparent 65%
+        );
+
+    transition:
+        0.3s ease;
+
+    cursor: pointer;
+}
+
+.drop-zone:hover,
+.drop-zone.dragging {
+
+    border-color:
+        #a78bfa;
+
+    background:
+        rgba(139,92,246,0.09);
+
+    transform: scale(1.01);
+}
+
+.upload-icon {
+
+    width: 65px;
+    height: 65px;
+
+    margin:
+        0 auto 20px;
+
+    border-radius: 18px;
+
+    background:
+        rgba(139,92,246,0.12);
+
+    color:
+        #a78bfa;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 24px;
+
+    box-shadow:
+        0 0 30px rgba(139,92,246,0.12);
+}
+
+.drop-zone h2 {
+
+    font-size: 19px;
+
+    margin-bottom: 8px;
+}
+
+.drop-zone p {
+
+    color: var(--muted);
+
+    font-size: 12px;
+
+    margin-bottom: 10px;
+}
+
+.file-types {
+
+    display: block;
+
+    color: #6f738c;
+
+    font-size: 10px;
+
+    margin-bottom: 22px;
+}
+
+.browse-btn {
+
+    padding:
+        12px 18px;
+
+    font-size: 12px;
+}
+
+
+/* =========================================
+   FILE PREVIEW
+========================================= */
+
+.file-preview {
+
+    display: none;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 16px;
+
+    margin-top: 20px;
+
+    border-radius: 14px;
+
+    background:
+        rgba(255,255,255,0.04);
+
+    border:
+        1px solid rgba(255,255,255,0.08);
+}
+
+.file-preview.show {
+
+    display: flex;
+
+    animation:
+        fileAppear 0.35s ease;
+}
+
+@keyframes fileAppear {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(8px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+.file-icon {
+
+    width: 45px;
+    height: 45px;
+
+    border-radius: 11px;
+
+    background:
+        rgba(239,68,68,0.12);
+
+    color:
+        #f87171;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+}
+
+.file-information {
+
+    flex: 1;
+
+    min-width: 0;
+}
+
+.file-information strong {
+
+    display: block;
+
+    font-size: 12px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+.file-information span {
+
+    display: block;
+
+    color: var(--muted);
+
+    font-size: 9px;
+
+    margin-top: 4px;
+}
+
+.progress-container {
+
+    height: 4px;
+
+    width: 100%;
+
+    background:
+        rgba(255,255,255,0.07);
+
+    border-radius: 10px;
+
+    margin-top: 10px;
+
+    overflow: hidden;
+}
+
+.progress-bar {
+
+    height: 100%;
+
+    width: 0%;
+
+    background:
+        var(--gradient);
+
+    border-radius: inherit;
+
+    transition:
+        width 0.25s ease;
+}
+
+.remove-file {
+
+    width: 35px;
+    height: 35px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background:
+        rgba(239,68,68,0.08);
+
+    color:
+        #f87171;
+}
+
+
+/* =========================================
+   ANALYSIS OPTIONS
+========================================= */
+
+.analysis-options {
+
+    margin-top: 35px;
+}
+
+.analysis-options h3 {
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+}
+
+.options-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 12px;
+}
+
+.analysis-option {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 15px;
+
+    border-radius: 12px;
+
+    border:
+        1px solid rgba(255,255,255,0.07);
+
+    background:
+        rgba(255,255,255,0.025);
+
+    cursor: pointer;
+
+    transition:
+        0.3s;
+}
+
+.analysis-option:hover {
+
+    background:
+        rgba(139,92,246,0.06);
+
+    border-color:
+        rgba(139,92,246,0.2);
+}
+
+.analysis-option input {
+
+    display: none;
+}
+
+.custom-checkbox {
+
+    width: 19px;
+    height: 19px;
+
+    border-radius: 5px;
+
+    border:
+        1px solid rgba(255,255,255,0.15);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    font-size: 9px;
+}
+
+.analysis-option input:checked
+~ .custom-checkbox {
+
+    background:
+        var(--gradient);
+
+    border-color:
+        transparent;
+}
+
+.analysis-option strong {
+
+    display: block;
+
+    font-size: 11px;
+}
+
+.analysis-option small {
+
+    display: block;
+
+    color: var(--muted);
+
+    font-size: 9px;
+
+    margin-top: 4px;
+}
+
+
+/* =========================================
+   ANALYZE BUTTON
+========================================= */
+
+.analyze-btn {
+
+    width: 100%;
+
+    margin-top: 30px;
+
+    padding:
+        15px;
+
+    font-size: 13px;
+}
+
+.analyze-btn:disabled {
+
+    opacity: 0.45;
+
+    cursor: not-allowed;
+
+    transform: none;
+
+    box-shadow: none;
+}
+
+.security-note {
+
+    text-align: center;
+
+    color: #6f738c;
+
+    font-size: 9px;
+
+    margin-top: 15px;
+}
+
+.security-note i {
+
+    color: #4ade80;
+
+    margin-right: 5px;
+}
+
+
+/* =========================================
+   INFO CARDS
+========================================= */
+
+.upload-info {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+.info-card {
+
+    display: flex;
+
+    gap: 13px;
+
+    padding: 20px;
+
+    border-radius: 15px;
+
+    background:
+        rgba(255,255,255,0.025);
+
+    border:
+        1px solid rgba(255,255,255,0.07);
+}
+
+.info-icon {
+
+    min-width: 38px;
+    height: 38px;
+
+    border-radius: 10px;
+
+    background:
+        rgba(139,92,246,0.1);
+
+    color:
+        #a78bfa;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 14px;
+}
+
+.info-card h3 {
+
+    font-size: 11px;
+
+    margin-bottom: 7px;
+}
+
+.info-card p {
+
+    color: var(--muted);
+
+    font-size: 9px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   PROFILE BUTTON
+========================================= */
+
+.profile-button {
+
+    width: 38px;
+    height: 38px;
+
+    border: none;
+
+    border-radius: 11px;
+
+    background:
+        rgba(255,255,255,0.06);
+
+    color: white;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+
+    .upload-page {
+
+        padding:
+            40px 20px 70px;
+    }
+
+    .upload-container {
+
+        padding: 25px;
+    }
+
+    .upload-info {
+
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .upload-steps {
+
+        justify-content: space-between;
+    }
+
+    .step-connector {
+
+        width: 35px;
+
+        margin:
+            0 5px;
+    }
+
+    .upload-step span {
+
+        display: none;
+    }
+
+    .drop-zone {
+
+        padding:
+            40px 20px;
+    }
+
+    .options-grid {
+
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================================
+   STATUS / ERROR BANNER
+========================================= */
+
+.upload-alert {
+    display: none;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+    padding: 13px 16px;
+    border-radius: 12px;
+    font-size: 13px;
+    line-height: 1.5;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.05);
+    color: #e5e7f5;
+}
+
+.upload-alert.show {
+    display: flex;
+    animation: fileAppear 0.3s ease;
+}
+
+.upload-alert i { flex-shrink: 0; }
+
+.upload-alert a {
+    margin-left: auto;
+    flex-shrink: 0;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.upload-alert.error   { background: rgba(239,68,68,0.12);  border-color: rgba(239,68,68,0.35);  color: #ffc9c9; }
+.upload-alert.warning { background: rgba(245,158,11,0.12); border-color: rgba(245,158,11,0.35); color: #ffe2a8; }
+.upload-alert.success { background: rgba(34,197,94,0.12);  border-color: rgba(34,197,94,0.35);  color: #b7f5cf; }
+.upload-alert.info    { background: rgba(99,102,241,0.12); border-color: rgba(99,102,241,0.35); color: #d4d6ff; }
+
+
+/* =========================================
+   COMPLETED STEPS
+========================================= */
+
+.upload-step.done {
+    color: #d6d9ee;
+}
+
+.upload-step.done .step-circle {
+    background: rgba(34,197,94,0.18);
+    border-color: rgba(34,197,94,0.5);
+    color: #86efac;
+}
+
+
+/* =========================================
+   DROP ZONE KEYBOARD FOCUS
+========================================= */
+
+.drop-zone:focus-visible {
+    outline: 2px solid rgba(139,92,246,0.7);
+    outline-offset: 3px;
+}
+
+.remove-file:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}

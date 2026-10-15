@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Resume History | ResumeAI</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="stylesheet"
+          href="history.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+
+<div class="dashboard-layout">
+
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-logo">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                </div>
+
+                <span>
+                    Resume<span class="logo-highlight">AI</span>
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <span class="nav-title">
+                MAIN
+            </span>
+
+
+            <a href="dashboard.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a href="upload.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                <span>
+                    Analyze Resume
+                </span>
+
+            </a>
+
+
+            <a href="history.html"
+               class="sidebar-link active">
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                <span>
+                    Resume History
+                </span>
+
+            </a>
+
+
+            <span class="nav-title">
+                ACCOUNT
+            </span>
+
+
+            <a href="profile.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-user"></i>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a href="settings.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-gear"></i>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <!-- SIDEBAR BOTTOM -->
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <div class="upgrade-icon">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                </div>
+
+                <strong>
+                    Upgrade to Pro
+                </strong>
+
+                <p>
+                    Unlock advanced AI analysis.
+                </p>
+
+                <button>
+                    Upgrade
+                </button>
+
+            </div>
+
+
+            <button class="logout-btn"
+                    onclick="logoutUser()">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =========================================
+         MAIN
+    ========================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOPBAR -->
+
+        <header class="dashboard-topbar">
+
+            <div>
+
+                <button class="sidebar-toggle"
+                        onclick="toggleSidebar()">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+
+                <div class="dashboard-title">
+
+                    <span class="section-label">
+                        RESUME MANAGEMENT
+                    </span>
+
+                    <h1>
+                        Resume History 📁
+                    </h1>
+
+                    <p>
+                        Track and review your previous resume analyses.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+                <button class="notification-btn">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="user-profile">
+
+                    <div class="user-avatar">
+                        V
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Vedika
+                        </strong>
+
+                        <small>
+                            Job Seeker
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =========================================
+             STATISTICS
+        ========================================== -->
+
+        <section class="history-stats">
+
+
+            <div class="history-stat-card">
+
+                <div class="history-stat-icon purple-bg">
+
+                    <i class="fa-solid fa-file-lines"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Total Analyses
+                    </span>
+
+                    <strong id="totalAnalyses">
+                        12
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="history-stat-card">
+
+                <div class="history-stat-icon green-bg">
+
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Average ATS Score
+                    </span>
+
+                    <strong id="averageScore">
+                        83
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="history-stat-card">
+
+                <div class="history-stat-icon blue-bg">
+
+                    <i class="fa-solid fa-ranking-star"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Best Score
+                    </span>
+
+                    <strong id="bestScore">
+                        91
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="history-stat-card">
+
+                <div class="history-stat-icon pink-bg">
+
+                    <i class="fa-solid fa-calendar-check"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        This Month
+                    </span>
+
+                    <strong id="monthlyAnalyses">
+                        3
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             HISTORY CARD
+        ========================================== -->
+
+        <section class="history-card">
+
+
+            <!-- HEADER -->
+
+            <div class="history-header">
+
+                <div>
+
+                    <h2>
+                        Analysis Reports
+                    </h2>
+
+                    <p>
+                        Your previously analyzed resumes
+                    </p>
+
+                </div>
+
+
+                <a href="upload.html"
+                   class="new-analysis-btn">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    Analyze New Resume
+
+                </a>
+
+            </div>
+
+
+
+            <!-- FILTER BAR -->
+
+            <div class="history-toolbar">
+
+
+                <div class="history-search">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    <input
+                        type="text"
+                        id="searchResume"
+                        placeholder="Search resumes..."
+                    >
+
+                </div>
+
+
+                <div class="history-filters">
+
+                    <select id="scoreFilter">
+
+                        <option value="all">
+                            All Scores
+                        </option>
+
+                        <option value="excellent">
+                            Excellent (80+)
+                        </option>
+
+                        <option value="good">
+                            Good (60-79)
+                        </option>
+
+                        <option value="needs">
+                            Needs Improvement (<60)
+                        </option>
+
+                    </select>
+
+
+                    <select id="dateFilter">
+
+                        <option value="all">
+                            All Dates
+                        </option>
+
+                        <option value="today">
+                            Today
+                        </option>
+
+                        <option value="week">
+                            This Week
+                        </option>
+
+                        <option value="month">
+                            This Month
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- =========================================
+                 TABLE
+            ========================================== -->
+
+            <div class="history-table-wrapper">
+
+                <table class="history-table">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>
+                                RESUME
+                            </th>
+
+                            <th>
+                                DATE
+                            </th>
+
+                            <th>
+                                ATS SCORE
+                            </th>
+
+                            <th>
+                                BEST MATCH
+                            </th>
+
+                            <th>
+                                STATUS
+                            </th>
+
+                            <th>
+                                ACTION
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody id="historyTableBody">
+
+
+                        
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- EMPTY SEARCH STATE -->
+
+            <div id="emptyHistory"
+                 class="empty-history">
+
+                <div>
+
+                    <i class="fa-solid fa-folder-open"></i>
+
+                </div>
+
+                <h3>
+                    No resumes found
+                </h3>
+
+                <p>
+                    Try changing your search or filters.
+                </p>
+
+            </div>
+
+
+            <!-- PAGINATION -->
+
+            <div class="history-pagination">
+
+                <span>
+                    Showing <strong>1-4</strong> of <strong>12</strong> analyses
+                </span>
+
+
+                <div class="pagination-buttons">
+
+                    <button disabled>
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+
+                    <button class="active-page">
+                        1
+                    </button>
+
+                    <button>
+                        2
+                    </button>
+
+                    <button>
+                        3
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 ResumeAI
+            </span>
+
+            <span>
+                AI-powered career intelligence
+            </span>
+
+        </footer>
+
+
+    </main>
+
+</div>
+
+
+<script src="history.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1874 @@
+/* =========================================
+   RESUMEAI - ANALYSIS REPORT
+   DARK NEON THEME
+========================================= */
+
+
+/* =========================================
+   GLOBAL
+========================================= */
+
+.dashboard-main {
+    background:
+        radial-gradient(
+            circle at 75% 5%,
+            rgba(100, 45, 220, 0.12),
+            transparent 30%
+        ),
+        radial-gradient(
+            circle at 15% 80%,
+            rgba(70, 40, 180, 0.08),
+            transparent 28%
+        ),
+        #050817;
+
+    min-height: 100vh;
+
+    color: #f5f7ff;
+}
+
+
+/* =========================================
+   REPORT PAGE
+========================================= */
+
+.report-page {
+    width: 100%;
+    max-width: 1240px;
+
+    margin: 0 auto;
+
+    padding: 30px 38px 70px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   TOPBAR
+========================================= */
+
+.topbar {
+    background: transparent !important;
+
+    border-bottom: 1px solid
+        rgba(130, 100, 255, 0.08);
+
+    color: #ffffff;
+}
+
+.page-heading h1 {
+    color: #ffffff !important;
+}
+
+.page-heading p {
+    color: #9299b5 !important;
+}
+
+.notification-btn,
+.sidebar-toggle {
+    background: rgba(18, 22, 48, 0.75);
+
+    border: 1px solid
+        rgba(120, 95, 255, 0.2);
+
+    color: #d9dcff;
+}
+
+
+/* =========================================
+   REPORT HEADER
+========================================= */
+
+.report-header-card {
+    width: 100%;
+    min-height: 82px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 24px;
+
+    padding: 20px 24px;
+
+    margin-bottom: 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(18, 20, 52, 0.98),
+            rgba(9, 13, 35, 0.98)
+        );
+
+    border: 1px solid
+        rgba(118, 73, 255, 0.45);
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 0 30px
+        rgba(91, 47, 220, 0.08);
+}
+
+.report-file {
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    min-width: 0;
+}
+
+.report-file-icon {
+    width: 52px;
+    height: 52px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 13px;
+
+    background:
+        rgba(255, 65, 91, 0.12);
+
+    border: 1px solid
+        rgba(255, 65, 91, 0.2);
+
+    color: #ff5269;
+
+    font-size: 22px;
+
+    box-shadow:
+        0 0 20px
+        rgba(255, 65, 91, 0.08);
+}
+
+.report-file h2 {
+    margin: 0 0 5px;
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    font-weight: 750;
+}
+
+.report-file p {
+    margin: 0;
+
+    color: #858da9;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.back-history-btn {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 10px 16px;
+
+    border-radius: 9px;
+
+    background:
+        rgba(75, 45, 180, 0.08);
+
+    border: 1px solid
+        rgba(132, 91, 255, 0.45);
+
+    color: #c8b9ff;
+
+    font-size: 13px;
+
+    font-weight: 650;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.back-history-btn:hover {
+    background:
+        rgba(105, 66, 230, 0.18);
+
+    border-color:
+        rgba(151, 119, 255, 0.75);
+
+    color: #ffffff;
+
+    box-shadow:
+        0 0 18px
+        rgba(112, 71, 255, 0.18);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   ATS SCORE HERO
+========================================= */
+
+.report-score-card {
+    width: 100%;
+
+    min-height: 178px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 38px;
+
+    padding: 30px 38px;
+
+    margin-bottom: 20px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 15% 50%,
+            rgba(101, 54, 255, 0.22),
+            transparent 34%
+        ),
+        linear-gradient(
+            120deg,
+            #110a2d,
+            #090d25 55%,
+            #071329
+        );
+
+    border: 1px solid
+        rgba(112, 70, 255, 0.48);
+
+    border-radius: 17px;
+
+    box-shadow:
+        0 0 35px
+        rgba(91, 42, 225, 0.12);
+}
+
+.report-score-card::after {
+    content: "";
+
+    position: absolute;
+
+    right: -80px;
+    top: -100px;
+
+    width: 260px;
+    height: 260px;
+
+    border-radius: 50%;
+
+    border: 1px solid
+        rgba(122, 80, 255, 0.12);
+}
+
+.score-circle {
+    width: 140px;
+    height: 140px;
+
+    min-width: 140px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background:
+        radial-gradient(
+            circle,
+            #090b20 54%,
+            #111535 55%,
+            #111535 100%
+        );
+
+    border: 8px solid #7547ff;
+
+    box-shadow:
+        0 0 0 5px
+        rgba(117, 71, 255, 0.08),
+
+        0 0 25px
+        rgba(117, 71, 255, 0.4),
+
+        inset 0 0 20px
+        rgba(117, 71, 255, 0.08);
+
+    position: relative;
+
+    z-index: 2;
+}
+
+.score-circle > div {
+    text-align: center;
+}
+
+.score-number {
+    color: #ffffff;
+
+    font-size: 37px;
+
+    font-weight: 800;
+
+    line-height: 1;
+}
+
+.score-total {
+    color: #9aa2c0;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+.score-details {
+    position: relative;
+
+    z-index: 2;
+
+    flex: 1;
+}
+
+.section-label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    color: #8b63ff;
+
+    font-size: 11px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.3px;
+}
+
+.score-details h2 {
+    margin: 0 0 9px;
+
+    color: #ffffff;
+
+    font-size: 26px;
+
+    line-height: 1.25;
+}
+
+.score-details p {
+    margin: 0;
+
+    max-width: 700px;
+
+    color: #a1a8c2;
+
+    font-size: 14px;
+
+    line-height: 1.65;
+}
+
+
+/* =========================================
+   SUMMARY CARDS
+========================================= */
+
+.report-summary-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 16px;
+
+    margin-bottom: 20px;
+}
+
+.report-summary-card {
+    min-height: 88px;
+
+    box-sizing: border-box;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0c1129,
+            #080d21
+        );
+
+    border: 1px solid
+        rgba(91, 105, 180, 0.24);
+
+    border-radius: 14px;
+
+    box-shadow:
+        0 8px 25px
+        rgba(0, 0, 0, 0.16);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.report-summary-card:hover {
+    transform: translateY(-2px);
+
+    border-color:
+        rgba(124, 83, 255, 0.5);
+
+    box-shadow:
+        0 0 25px
+        rgba(102, 62, 235, 0.12);
+}
+
+.summary-icon {
+    width: 48px;
+    height: 48px;
+
+    min-width: 48px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 12px;
+
+    font-size: 19px;
+}
+
+.skills-icon {
+    background:
+        rgba(112, 76, 255, 0.16);
+
+    color: #a986ff;
+
+    border: 1px solid
+        rgba(126, 91, 255, 0.18);
+}
+
+.education-icon {
+    background:
+        rgba(0, 205, 153, 0.13);
+
+    color: #00d99f;
+
+    border: 1px solid
+        rgba(0, 205, 153, 0.18);
+}
+
+.experience-icon {
+    background:
+        rgba(255, 151, 42, 0.13);
+
+    color: #ff9a29;
+
+    border: 1px solid
+        rgba(255, 151, 42, 0.18);
+}
+
+.report-summary-card span {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #858da8;
+
+    font-size: 12px;
+}
+
+.report-summary-card strong {
+    display: block;
+
+    color: #ffffff;
+
+    font-size: 23px;
+
+    line-height: 1.1;
+}
+
+
+/* =========================================
+   REPORT SECTIONS
+========================================= */
+
+.report-section {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 24px;
+
+    margin-bottom: 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #0b1027,
+            #080c20
+        );
+
+    border: 1px solid
+        rgba(87, 104, 179, 0.22);
+
+    border-radius: 16px;
+
+    box-shadow:
+        0 8px 28px
+        rgba(0, 0, 0, 0.14);
+
+    transition:
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.report-section:hover {
+    border-color:
+        rgba(113, 78, 238, 0.36);
+
+    box-shadow:
+        0 0 25px
+        rgba(81, 52, 185, 0.08);
+}
+
+.section-heading {
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding-bottom: 15px;
+
+    margin-bottom: 18px;
+
+    border-bottom: 1px solid
+        rgba(106, 118, 177, 0.15);
+}
+
+.section-heading h2 {
+    margin: 0;
+
+    color: #ffffff;
+
+    font-size: 19px;
+
+    font-weight: 750;
+}
+
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.report-skills {
+    display: flex;
+
+    flex-wrap: wrap;
+
+    align-items: center;
+
+    gap: 9px;
+}
+
+.report-skill-tag {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 8px 13px;
+
+    border-radius: 999px;
+
+    background:
+        rgba(87, 56, 190, 0.12);
+
+    border: 1px solid
+        rgba(116, 77, 239, 0.38);
+
+    color: #b9a4ff;
+
+    font-size: 12px;
+
+    font-weight: 650;
+
+    white-space: nowrap;
+
+    transition: all 0.2s ease;
+}
+
+.report-skill-tag:hover {
+    background:
+        rgba(111, 70, 238, 0.22);
+
+    border-color:
+        rgba(143, 111, 255, 0.7);
+
+    color: #ffffff;
+
+    box-shadow:
+        0 0 14px
+        rgba(115, 74, 255, 0.16);
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================
+   EDUCATION / EXPERIENCE
+========================================= */
+
+.report-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.report-list-item {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 16px 18px;
+
+    background:
+        rgba(10, 16, 39, 0.85);
+
+    border: 1px solid
+        rgba(87, 104, 179, 0.2);
+
+    border-radius: 12px;
+
+    transition:
+        border-color 0.2s ease,
+        background 0.2s ease;
+}
+
+.report-list-item:hover {
+    background:
+        rgba(18, 23, 51, 0.95);
+
+    border-color:
+        rgba(116, 78, 239, 0.4);
+}
+
+.report-list-item strong {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #f4f5ff;
+
+    font-size: 14px;
+}
+
+.report-list-item p {
+    margin: 0;
+
+    color: #8e96b1;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   ATS FEEDBACK
+========================================= */
+
+.feedback-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 11px;
+}
+
+.feedback-item {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 13px;
+
+    padding: 14px 16px;
+
+    background:
+        rgba(9, 15, 36, 0.8);
+
+    border: 1px solid
+        rgba(87, 104, 179, 0.2);
+
+    border-radius: 11px;
+}
+
+.feedback-icon {
+    width: 34px;
+    height: 34px;
+
+    min-width: 34px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background:
+        rgba(105, 67, 233, 0.14);
+
+    color: #9d7cff;
+}
+
+.feedback-item p {
+    margin: 0;
+
+    color: #969db7;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   RECOMMENDATIONS
+========================================= */
+
+.recommendation-list {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+.recommendation-item {
+    padding: 16px 18px;
+
+    background:
+        rgba(10, 15, 37, 0.9);
+
+    border: 1px solid
+        rgba(88, 104, 178, 0.2);
+
+    border-left: 3px solid #7650ff;
+
+    border-radius: 11px;
+}
+
+.recommendation-item h3 {
+    margin: 0 0 7px;
+
+    color: #ffffff;
+
+    font-size: 14px;
+}
+
+.recommendation-item p {
+    margin: 0;
+
+    color: #929ab4;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.report-empty {
+    padding: 25px;
+
+    text-align: center;
+
+    color: #7f88a5;
+
+    background:
+        rgba(10, 15, 35, 0.7);
+
+    border: 1px dashed
+        rgba(101, 112, 170, 0.3);
+
+    border-radius: 11px;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .report-page {
+        padding: 25px 24px 60px;
+    }
+
+}
+
+
+@media (max-width: 800px) {
+
+    .report-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .report-header-card {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+    .back-history-btn {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    .report-score-card {
+        flex-direction: column;
+
+        text-align: center;
+
+        padding: 28px;
+    }
+
+    .score-details p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .report-page {
+        padding: 18px 14px 40px;
+    }
+
+    .report-score-card {
+        padding: 22px 17px;
+    }
+
+    .report-section {
+        padding: 20px 16px;
+    }
+
+    .score-circle {
+        width: 120px;
+        height: 120px;
+
+        min-width: 120px;
+    }
+
+    .score-number {
+        font-size: 31px;
+    }
+
+    .score-details h2 {
+        font-size: 22px;
+    }
+
+}
+
+/* =========================================================
+   RESUMEAI - UNIFIED DARK PURPLE SIDEBAR
+   Matches the Analysis Report background
+========================================================= */
+
+.sidebar {
+    width: 268px !important;
+    box-sizing: border-box;
+
+    background:
+        radial-gradient(circle at 75% 5%, rgba(100, 45, 220, 0.12), transparent 30%),
+        radial-gradient(circle at 15% 80%, rgba(70, 40, 180, 0.08), transparent 28%),
+        #050817 !important;
+
+    border-right: 1px solid rgba(130, 100, 255, 0.12) !important;
+    box-shadow: 8px 0 35px rgba(0, 0, 0, 0.20);
+
+    padding: 26px 16px !important;
+    font-family: "Inter", sans-serif;
+    overflow: hidden;
+}
+
+.sidebar-logo {
+    display: flex !important;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 12px 25px !important;
+    margin-bottom: 18px;
+    border-bottom: 1px solid rgba(130, 100, 255, 0.10) !important;
+}
+
+.sidebar-logo .logo-icon {
+    width: 46px !important;
+    height: 46px !important;
+    min-width: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px !important;
+
+    background: linear-gradient(135deg, #633cff, #8b5cf6) !important;
+    color: #ffffff !important;
+    font-size: 19px !important;
+
+    box-shadow:
+        0 0 22px rgba(112, 70, 255, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.15);
+}
+
+.sidebar-logo > span {
+    color: #f5f7ff !important;
+    font-family: "Inter", sans-serif;
+    font-size: 21px !important;
+    font-weight: 750 !important;
+    letter-spacing: -0.6px;
+    line-height: 1;
+}
+
+.sidebar-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 7px !important;
+    flex: 1;
+}
+
+.sidebar .nav-title {
+    color: #5f6685 !important;
+    margin: 16px 10px 10px !important;
+    font-size: 9px !important;
+    font-weight: 800 !important;
+    letter-spacing: 2px !important;
+}
+
+.sidebar .nav-item {
+    position: relative;
+    width: 100%;
+    min-height: 48px !important;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    gap: 14px !important;
+    padding: 0 14px !important;
+
+    border-radius: 12px !important;
+    border: 1px solid transparent !important;
+    background: transparent !important;
+
+    color: #858da9 !important;
+    font-family: "Inter", sans-serif;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-decoration: none;
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.sidebar .nav-item i {
+    width: 21px !important;
+    min-width: 21px;
+    text-align: center;
+    color: #777f9e !important;
+    font-size: 17px !important;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.sidebar .nav-item:hover {
+    color: #ffffff !important;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(110, 70, 240, 0.12),
+            rgba(110, 70, 240, 0.035)
+        ) !important;
+    border-color: rgba(121, 82, 240, 0.16) !important;
+    transform: translateX(3px);
+}
+
+.sidebar .nav-item:hover i {
+    color: #a987ff !important;
+    transform: scale(1.06);
+}
+
+.sidebar .nav-item[href="history.html"] {
+    color: #ffffff !important;
+    background:
+        linear-gradient(
+            135deg,
+            rgba(112, 69, 242, 0.24),
+            rgba(84, 61, 190, 0.08)
+        ) !important;
+    border: 1px solid rgba(132, 91, 255, 0.30) !important;
+    box-shadow: 0 0 20px rgba(105, 65, 230, 0.08);
+}
+
+.sidebar .nav-item[href="history.html"] i {
+    color: #a982ff !important;
+    filter: drop-shadow(0 0 7px rgba(154, 116, 255, 0.50));
+}
+
+.sidebar .nav-item[href="history.html"]::before {
+    content: "";
+    position: absolute;
+    left: -16px;
+    top: 50%;
+    width: 4px;
+    height: 30px;
+    transform: translateY(-50%);
+    border-radius: 0 5px 5px 0;
+
+    background: linear-gradient(180deg, #a878ff, #653dff);
+    box-shadow: 0 0 14px rgba(129, 76, 255, 0.85);
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    padding-top: 18px;
+    border-top: 1px solid rgba(130, 100, 255, 0.09);
+}
+
+.sidebar-bottom .nav-item:first-child {
+    color: #7f87a4 !important;
+}
+
+.sidebar-bottom .nav-item:first-child i {
+    color: #717997 !important;
+}
+
+.sidebar .logout-btn {
+    margin-top: 5px;
+    color: #747c99 !important;
+    background: transparent !important;
+}
+
+.sidebar .logout-btn i {
+    color: #6e7692 !important;
+}
+
+.sidebar .logout-btn:hover {
+    color: #ff7181 !important;
+    background: rgba(255, 75, 100, 0.07) !important;
+    border-color: rgba(255, 75, 100, 0.12) !important;
+}
+
+.sidebar .logout-btn:hover i {
+    color: #ff7181 !important;
+}
+
+.sidebar::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: -1px;
+    width: 1px;
+    height: 100%;
+    background:
+        linear-gradient(
+            180deg,
+            transparent,
+            rgba(125, 82, 245, 0.35),
+            transparent
+        );
+    pointer-events: none;
+}
+
+@media (max-width: 1000px) {
+    .sidebar {
+        width: 250px !important;
+    }
+}
+
+@media (max-width: 800px) {
+    .sidebar {
+        width: 268px !important;
+    }
+}
+
+/* =========================================================
+   FIX REPORT CONTENT OVERLAPPING SIDEBAR
+========================================================= */
+
+.dashboard-main {
+    margin-left: 268px !important;
+
+    width: calc(100% - 268px) !important;
+
+    min-height: 100vh;
+
+    box-sizing: border-box;
+
+    position: relative;
+
+    z-index: 1;
+}
+
+
+/* =========================================================
+   TOP BAR POSITION
+========================================================= */
+
+.dashboard-main .topbar {
+    width: 100% !important;
+
+    box-sizing: border-box;
+
+    position: relative;
+
+    z-index: 2;
+
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+}
+
+
+/* =========================================================
+   REPORT CONTENT POSITION
+========================================================= */
+
+.dashboard-main .report-page {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   SIDEBAR STAYS ABOVE BACKGROUND,
+   BUT DOES NOT COVER MAIN CONTENT
+========================================================= */
+
+.sidebar {
+    position: fixed !important;
+
+    left: 0;
+    top: 0;
+
+    width: 268px !important;
+
+    height: 100vh;
+
+    z-index: 1000 !important;
+}
+
+
+/* =========================================================
+   PREVENT TOPBAR ELEMENTS FROM BEING PUSHED/OVERLAPPED
+========================================================= */
+
+.page-heading {
+    min-width: 0;
+
+    flex: 1;
+}
+
+.page-heading h1 {
+    margin: 0 !important;
+}
+
+.page-heading p {
+    margin: 4px 0 0 !important;
+}
+
+.notification-btn {
+    flex-shrink: 0;
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .dashboard-main {
+        margin-left: 0 !important;
+
+        width: 100% !important;
+    }
+
+}
+/* =========================================================
+   FINAL REPORT LAYOUT FIX
+   Sidebar + Topbar Alignment
+========================================================= */
+
+
+/* =========================================================
+   SIDEBAR
+   Keep the same 250px width as the global layout
+========================================================= */
+
+.sidebar {
+    width: 250px !important;
+
+    left: 0 !important;
+    top: 0 !important;
+    bottom: 0 !important;
+
+    position: fixed !important;
+
+    box-sizing: border-box;
+
+    z-index: 1000 !important;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+   EXACTLY MATCHES THE 250px SIDEBAR
+========================================================= */
+
+.dashboard-main {
+    width: calc(100% - 250px) !important;
+
+    margin-left: 250px !important;
+
+    min-height: 100vh;
+
+    box-sizing: border-box;
+
+    position: relative;
+
+    z-index: 1;
+
+    padding:
+        0 34px 30px !important;
+}
+
+
+/* =========================================================
+   REPORT TOPBAR
+========================================================= */
+
+.dashboard-main .topbar {
+    width: 100%;
+
+    min-height: 100px;
+
+    box-sizing: border-box;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding:
+        22px 0 20px !important;
+
+    margin: 0 0 20px;
+
+    border-bottom:
+        1px solid
+        rgba(130, 100, 255, 0.08);
+
+    background: transparent !important;
+}
+
+
+/* =========================================================
+   HAMBURGER BUTTON
+========================================================= */
+
+.dashboard-main .sidebar-toggle {
+    position: absolute !important;
+
+    left: 0 !important;
+
+    top: 50% !important;
+
+    transform:
+        translateY(-50%) !important;
+
+    width: 38px !important;
+
+    height: 38px !important;
+
+    margin: 0 !important;
+
+    display: flex !important;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px !important;
+
+    background:
+        rgba(18, 22, 48, 0.85) !important;
+
+    border:
+        1px solid
+        rgba(120, 95, 255, 0.22) !important;
+
+    color: #b7a4ff !important;
+
+    z-index: 5;
+}
+
+
+/* =========================================================
+   PAGE HEADING
+   Move it away from hamburger
+========================================================= */
+
+.dashboard-main .page-heading {
+    min-width: 0;
+
+    flex: 1;
+
+    padding-left: 52px !important;
+
+    box-sizing: border-box;
+}
+
+
+/* TITLE */
+
+.dashboard-main .page-heading h1 {
+    margin: 0 !important;
+
+    color: #ffffff !important;
+
+    font-size: 29px !important;
+
+    font-weight: 800 !important;
+
+    line-height: 1.15;
+
+    letter-spacing: -0.8px;
+}
+
+
+/* SUBTITLE */
+
+.dashboard-main .page-heading p {
+    margin:
+        6px 0 0 !important;
+
+    color: #9299b5 !important;
+
+    font-size: 12px !important;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   NOTIFICATION BUTTON
+========================================================= */
+
+.dashboard-main .notification-btn {
+    position: relative;
+
+    flex-shrink: 0;
+
+    width: 40px !important;
+
+    height: 40px !important;
+
+    display: flex !important;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 10px !important;
+
+    background:
+        rgba(18, 22, 48, 0.80) !important;
+
+    border:
+        1px solid
+        rgba(120, 95, 255, 0.22) !important;
+
+    color: #c7b8ff !important;
+
+    z-index: 5;
+}
+
+
+/* =========================================================
+   REPORT PAGE
+   Don't shift it further right
+========================================================= */
+
+.dashboard-main .report-page {
+    width: 100%;
+
+    max-width: 1240px;
+
+    margin:
+        0 auto !important;
+
+    padding:
+        0 4px 70px !important;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   DESKTOP
+========================================================= */
+
+@media (min-width: 801px) {
+
+    .dashboard-main {
+        margin-left: 250px !important;
+
+        width:
+            calc(100% - 250px) !important;
+    }
+
+    .sidebar {
+        width: 250px !important;
+    }
+
+}
+
+
+/* =========================================================
+   TABLET / MOBILE
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .sidebar {
+        width: 250px !important;
+
+        transform:
+            translateX(-100%);
+    }
+
+    .sidebar.show,
+    .sidebar.open {
+        transform:
+            translateX(0);
+    }
+
+    .dashboard-main {
+        width: 100% !important;
+
+        margin-left: 0 !important;
+
+        padding:
+            0 20px 30px !important;
+    }
+
+    .dashboard-main .topbar {
+        min-height: 90px;
+
+        padding:
+            18px 0 !important;
+    }
+
+    .dashboard-main .page-heading {
+        padding-left: 48px !important;
+    }
+
+    .dashboard-main .page-heading h1 {
+        font-size: 24px !important;
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 500px) {
+
+    .dashboard-main {
+        padding:
+            0 14px 25px !important;
+    }
+
+    .dashboard-main .page-heading h1 {
+        font-size: 21px !important;
+    }
+
+    .dashboard-main .page-heading p {
+        font-size: 10px !important;
+    }
+
+    .dashboard-main .notification-btn {
+        width: 36px !important;
+        height: 36px !important;
+    }
+
+}
+/* REMOVE PURPLE LEFT ACCENT FROM RECOMMENDATION CARDS */
+
+#reportRecommendations .recommendation-item {
+    border-left: none !important;
+}
+/* =========================================
+   PDF / PRINT REPORT
+========================================= */
+
+@media print {
+
+    /* Hide browser-unnecessary elements */
+    .sidebar,
+    .topbar,
+    .sidebar-toggle,
+    .notification-btn,
+    .back-history-btn,
+    .download-report-btn {
+        display: none !important;
+    }
+
+
+    /* Remove page background restrictions */
+    html,
+    body {
+        background: #ffffff !important;
+        color: #111827 !important;
+        overflow: visible !important;
+    }
+
+
+    /* Expand report to full page */
+    .dashboard-main {
+        margin-left: 0 !important;
+        width: 100% !important;
+        padding: 0 !important;
+    }
+
+
+    .report-page {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 20px !important;
+    }
+
+
+    /* Keep report cards together */
+    .report-header-card,
+    .report-score-card,
+    .report-summary-card,
+    .report-section,
+    .recommendation-item,
+    .feedback-item {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+    }
+
+
+    /* Make cards readable on paper */
+    .report-header-card,
+    .report-score-card,
+    .report-summary-card,
+    .report-section {
+        background: #ffffff !important;
+        color: #111827 !important;
+        border: 1px solid #d1d5db !important;
+        box-shadow: none !important;
+    }
+
+
+    /* Text */
+    .report-page h1,
+    .report-page h2,
+    .report-page h3,
+    .report-page p,
+    .report-page span {
+        color: #111827 !important;
+    }
+
+
+    /* Preserve skill tags */
+    .report-skill-tag {
+        border: 1px solid #c7d2fe !important;
+        background: #eef2ff !important;
+        color: #3730a3 !important;
+    }
+
+
+    /* Recommendation cards */
+    .recommendation-item {
+        background: #ffffff !important;
+        border: 1px solid #d1d5db !important;
+        box-shadow: none !important;
+    }
+
+
+    /* Remove decorative effects */
+    .report-score-card::before,
+    .report-score-card::after {
+        display: none !important;
+    }
+}
+/* =========================================
+   DOWNLOAD PDF BUTTON
+========================================= */
+
+.download-report-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 10px 16px;
+
+    border-radius: 9px;
+
+    background:
+        rgba(75, 45, 180, 0.10) !important;
+
+    border:
+        1px solid
+        rgba(132, 91, 255, 0.45) !important;
+
+    color:
+        #c8b9ff !important;
+
+    font-size: 13px;
+
+    font-weight: 650;
+
+    cursor: pointer;
+
+    transition:
+        all 0.2s ease;
+}
+
+
+.download-report-btn:hover {
+
+    background:
+        rgba(105, 66, 230, 0.20) !important;
+
+    border-color:
+        rgba(151, 119, 255, 0.75) !important;
+
+    color:
+        #ffffff !important;
+
+    box-shadow:
+        0 0 18px
+        rgba(112, 71, 255, 0.18);
+
+    transform:
+        translateY(-1px);
+}
+
+
+.download-report-btn i {
+
+    color:
+        #a88cff;
+
+    font-size:
+        13px;
+}
+
+
+/* Keep PDF button hidden in printed report */
+
+@media print {
+
+    .download-report-btn {
+        display: none !important;
+    }
+
+}
+/* =========================================
+   FINAL REPORT SECTION HEADING SPACING
+========================================= */
+
+/* Center every report section heading */
+.report-section .section-heading {
+
+    display: flex !important;
+
+    justify-content: center !important;
+
+    align-items: center !important;
+
+    text-align: center !important;
+
+    width: 100% !important;
+
+    box-sizing: border-box;
+
+    margin-bottom: 32px !important;
+
+    padding-bottom: 16px !important;
+}
+
+
+/* Center the heading's inner wrapper */
+.report-section .section-heading > div {
+
+    width: 100% !important;
+
+    text-align: center !important;
+}
+
+
+/* Center label */
+.report-section .section-heading .section-label {
+
+    display: block;
+
+    text-align: center !important;
+
+    margin-bottom: 6px !important;
+}
+
+
+/* Center main heading */
+.report-section .section-heading h2 {
+
+    text-align: center !important;
+
+    margin: 0 !important;
+}
+
+
+/* Extra breathing room before section content */
+.report-section .section-heading + #reportSkills,
+.report-section .section-heading + #reportEducation,
+.report-section .section-heading + #reportExperience,
+.report-section .section-heading + #atsFeedback,
+.report-section .section-heading + #reportRecommendations {
+
+    margin-top: 4px !important;
+}
+/* =========================================
+   FINAL REPORT SECTION HEADING SPACING
+========================================= */
+
+/* Center every report section heading */
+.report-section .section-heading {
+
+    display: flex !important;
+
+    justify-content: center !important;
+
+    align-items: center !important;
+
+    text-align: center !important;
+
+    width: 100% !important;
+
+    box-sizing: border-box;
+
+    margin-bottom: 32px !important;
+
+    padding-bottom: 16px !important;
+}
+
+
+/* Center the heading's inner wrapper */
+.report-section .section-heading > div {
+
+    width: 100% !important;
+
+    text-align: center !important;
+}
+
+
+/* Center label */
+.report-section .section-heading .section-label {
+
+    display: block;
+
+    text-align: center !important;
+
+    margin-bottom: 6px !important;
+}
+
+
+/* Center main heading */
+.report-section .section-heading h2 {
+
+    text-align: center !important;
+
+    margin: 0 !important;
+}
+
+
+/* Extra breathing room before section content */
+.report-section .section-heading + #reportSkills,
+.report-section .section-heading + #reportEducation,
+.report-section .section-heading + #reportExperience,
+.report-section .section-heading + #atsFeedback,
+.report-section .section-heading + #reportRecommendations {
+
+    margin-top: 4px !important;
+}

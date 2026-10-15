@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>ResumeAI - Analysis Report</title>
+
+
+    <!-- Font Awesome -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+
+    <!-- Main CSS -->
+
+    <link
+        rel="stylesheet"
+        href="style.css"
+    >
+
+
+    <!-- Report CSS -->
+
+    <link
+        rel="stylesheet"
+        href="report.css"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- =========================================
+     SIDEBAR
+========================================= -->
+
+<aside
+    class="sidebar"
+    id="sidebar"
+>
+
+    <div class="sidebar-logo">
+
+        <div class="logo-icon">
+
+            <i class="fa-solid fa-file-lines"></i>
+
+        </div>
+
+        <span>ResumeAI</span>
+
+    </div>
+
+
+    <nav class="sidebar-nav">
+
+        <a
+            href="dashboard.html"
+            class="nav-item"
+        >
+
+            <i class="fa-solid fa-house"></i>
+
+            <span>Dashboard</span>
+
+        </a>
+
+
+        <a
+            href="upload.html"
+            class="nav-item"
+        >
+
+            <i class="fa-solid fa-cloud-arrow-up"></i>
+
+            <span>Analyze Resume</span>
+
+        </a>
+
+
+        <a
+            href="job-match.html"
+            class="nav-item"
+        >
+
+            <i class="fa-solid fa-bullseye"></i>
+
+            <span>Job Match</span>
+
+        </a>
+
+
+        <a
+            href="history.html"
+            class="nav-item"
+        >
+
+            <i class="fa-solid fa-clock-rotate-left"></i>
+
+            <span>Resume History</span>
+
+        </a>
+
+    </nav>
+
+
+    <div class="sidebar-bottom">
+
+        <a
+            href="#"
+            class="nav-item"
+        >
+
+            <i class="fa-solid fa-gear"></i>
+
+            <span>Settings</span>
+
+        </a>
+
+
+        <button
+            class="nav-item logout-btn"
+            onclick="logoutUser()"
+        >
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            <span>Logout</span>
+
+        </button>
+
+    </div>
+
+</aside>
+
+
+
+<!-- =========================================
+     MAIN CONTENT
+========================================= -->
+
+<main class="dashboard-main">
+
+    <!-- =====================================
+         TOP BAR
+    ====================================== -->
+
+    <header class="topbar">
+
+        <button
+            class="sidebar-toggle"
+            onclick="toggleSidebar()"
+        >
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+        <div class="page-heading">
+
+            <h1>Analysis Report</h1>
+
+            <p>
+                Detailed insights from your resume analysis
+            </p>
+
+        </div>
+
+
+        <button
+            class="notification-btn"
+        >
+
+            <i class="fa-regular fa-bell"></i>
+
+        </button>
+
+    </header>
+
+
+    
+
+
+
+
+    <!-- =====================================
+         REPORT CONTENT
+    ====================================== -->
+
+    <section class="report-page">
+
+
+        <!-- =================================
+             REPORT HEADER
+        ================================== -->
+
+        <div class="report-header-card">
+
+            <div class="report-file">
+
+                <div class="report-file-icon">
+
+                    <i class="fa-solid fa-file-pdf"></i>
+
+                </div>
+
+
+                <div>
+
+                    <h2 id="reportFilename">
+                        Resume.pdf
+                    </h2>
+
+                    <p id="reportDate">
+                        Resume Analysis
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            
+            <button
+              class="download-report-btn"
+              onclick="downloadReportPDF()"
+>
+               <i class="fa-solid fa-download"></i>
+               Download PDF
+            </button>
+            
+
+
+        </div>
+
+
+
+        <!-- =================================
+             ATS SCORE
+        ================================== -->
+
+        <div class="report-score-card">
+
+            <div class="score-circle">
+
+                <div>
+
+                    <span
+                        id="reportScore"
+                        class="score-number"
+                    >
+                        0
+                    </span>
+
+                    <span class="score-total">
+                        /100
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="score-details">
+
+                <span class="section-label">
+                    ATS SCORE
+                </span>
+
+                <h2 id="scoreTitle">
+                    Resume Analysis Score
+                </h2>
+
+                <p id="scoreDescription">
+                    Your resume analysis results are shown below.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================
+             SUMMARY CARDS
+        ================================== -->
+
+        <div class="report-summary-grid">
+
+
+            <div class="report-summary-card">
+
+                <div class="summary-icon skills-icon">
+
+                    <i class="fa-solid fa-code"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Skills Detected
+                    </span>
+
+                    <strong id="skillsCount">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="report-summary-card">
+
+                <div class="summary-icon education-icon">
+
+                    <i class="fa-solid fa-graduation-cap"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Education
+                    </span>
+
+                    <strong id="educationCount">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+            <div class="report-summary-card">
+
+                <div class="summary-icon experience-icon">
+
+                    <i class="fa-solid fa-briefcase"></i>
+
+                </div>
+
+                <div>
+
+                    <span>
+                        Experience
+                    </span>
+
+                    <strong id="experienceCount">
+                        0
+                    </strong>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- =================================
+             SKILLS
+        ================================== -->
+
+        <section class="report-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    
+                    <h2>
+                        Detected Skills
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div
+                id="reportSkills"
+                class="report-skills"
+            ></div>
+
+        </section>
+
+
+
+        <!-- =================================
+             EDUCATION
+        ================================== -->
+
+        <section class="report-section">
+
+            <div class="section-heading">
+
+                <div>
+
+
+                    <h2>
+                        Education
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div
+                id="reportEducation"
+                class="report-list"
+            ></div>
+
+        </section>
+
+
+
+        <!-- =================================
+             EXPERIENCE
+        ================================== -->
+
+        <section class="report-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    
+
+                    <h2>
+                        Experience
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div
+                id="reportExperience"
+                class="report-list"
+            ></div>
+
+        </section>
+
+
+
+        <!-- =================================
+             ATS FEEDBACK
+        ================================== -->
+
+        <section class="report-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        ATS INSIGHTS
+                    </span>
+
+                    <h2>
+                        ATS Feedback
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div
+                id="atsFeedback"
+                class="feedback-list"
+            ></div>
+
+        </section>
+
+
+
+        <!-- =================================
+             RECOMMENDATIONS
+        ================================== -->
+
+        <section class="report-section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <span class="section-label">
+                        RECOMMENDATIONS
+                    </span>
+
+                    <h2>
+                        Improvement Suggestions
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+            <div
+                id="reportRecommendations"
+                class="recommendation-list"
+            ></div>
+
+        </section>
+
+
+    </section>
+
+</main>
+
+
+
+<!-- =========================================
+     REPORT JAVASCRIPT
+========================================= -->
+
+<script src="report.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | ResumeAI</title>
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <link rel="stylesheet"
+          href="dashboard.css">
+
+</head>
+
+
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+
+    <!-- =========================================
+         SIDEBAR
+    ========================================== -->
+
+    <aside class="sidebar" id="sidebar">
+
+        <div class="sidebar-logo">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+
+                    <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                </div>
+
+                <span>
+                    Resume<span class="logo-highlight">AI</span>
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <nav class="sidebar-nav">
+
+            <span class="nav-title">
+                MAIN
+            </span>
+
+            <a href="dashboard.html"
+               class="sidebar-link active">
+
+                <i class="fa-solid fa-chart-pie"></i>
+
+                <span>
+                    Dashboard
+                </span>
+
+            </a>
+
+
+            <a href="upload.html"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-cloud-arrow-up"></i>
+
+                <span>
+                    Analyze Resume
+                </span>
+
+            </a>
+
+
+            <a href="#"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                <span>
+                    Resume History
+                </span>
+
+            </a>
+
+
+            <span class="nav-title">
+                ACCOUNT
+            </span>
+
+
+            <a href="#"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-user"></i>
+
+                <span>
+                    Profile
+                </span>
+
+            </a>
+
+
+            <a href="#"
+               class="sidebar-link">
+
+                <i class="fa-solid fa-gear"></i>
+
+                <span>
+                    Settings
+                </span>
+
+            </a>
+
+        </nav>
+
+
+        <div class="sidebar-bottom">
+
+            <div class="upgrade-card">
+
+                <div class="upgrade-icon">
+
+                    <i class="fa-solid fa-bolt"></i>
+
+                </div>
+
+                <strong>
+                    Upgrade to Pro
+                </strong>
+
+                <p>
+                    Unlock advanced AI analysis.
+                </p>
+
+                <button>
+                    Upgrade
+                </button>
+
+            </div>
+
+
+            <button class="logout-btn"
+                    onclick="logoutUser()">
+
+                <i class="fa-solid fa-right-from-bracket"></i>
+
+                Logout
+
+            </button>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =========================================
+         MAIN DASHBOARD
+    ========================================== -->
+
+    <main class="dashboard-main">
+
+
+        <!-- TOP BAR -->
+
+        <header class="dashboard-topbar">
+
+            <div>
+
+                <button class="sidebar-toggle"
+                        onclick="toggleSidebar()">
+
+                    <i class="fa-solid fa-bars"></i>
+
+                </button>
+
+                <div class="dashboard-title">
+
+                    <span class="section-label">
+                        OVERVIEW
+                    </span>
+
+                    <h1>
+                        Welcome back, Vedika 👋
+                    </h1>
+
+                    <p>
+                        Here's what's happening with your resumes.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="topbar-actions">
+
+                <button class="notification-btn">
+
+                    <i class="fa-regular fa-bell"></i>
+
+                    <span></span>
+
+                </button>
+
+
+                <div class="user-profile">
+
+                    <div class="user-avatar">
+                        V
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Vedika
+                        </strong>
+
+                        <small>
+                            Job Seeker
+                        </small>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =========================================
+             SUMMARY CARDS
+        ========================================== -->
+
+        <section class="summary-grid">
+
+
+            <div class="summary-card score-summary">
+
+                <div class="summary-card-top">
+
+                    <div>
+
+                        <span>
+                            Latest ATS Score
+                        </span>
+
+                        <h2>
+                            <span id="atsScore">85</span>
+                            <small>/100</small>
+                        </h2>
+
+                    </div>
+
+                    <div class="summary-icon purple-bg">
+
+                        <i class="fa-solid fa-bullseye"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="score-progress">
+
+                    <div id="atsProgress"></div>
+
+                </div>
+
+
+                <p class="positive-text">
+
+                    <i class="fa-solid fa-arrow-trend-up"></i>
+
+                    8% higher than your previous resume
+
+                </p>
+
+            </div>
+
+
+
+            <div class="summary-card">
+
+                <div class="summary-card-top">
+
+                    <div>
+
+                        <span>
+                            Resumes Analyzed
+                        </span>
+
+                        <h2>
+                            <span id="resumeCount">12</span>
+                        </h2>
+
+                    </div>
+
+                    <div class="summary-icon blue-bg">
+
+                        <i class="fa-regular fa-file-lines"></i>
+
+                    </div>
+
+                </div>
+
+
+                <p class="summary-description">
+
+                    <i class="fa-solid fa-arrow-up"></i>
+
+                    3 this month
+
+                </p>
+
+            </div>
+
+
+
+            <div class="summary-card">
+
+                <div class="summary-card-top">
+
+                    <div>
+
+                        <span>
+                            Skills Detected
+                        </span>
+
+                        <h2>
+                            <span id="skillsCount">24</span>
+                        </h2>
+
+                    </div>
+
+                    <div class="summary-icon pink-bg">
+
+                        <i class="fa-solid fa-code"></i>
+
+                    </div>
+
+                </div>
+
+
+                <p class="summary-description">
+
+                    <i class="fa-solid fa-plus"></i>
+
+                    5 new skills found
+
+                </p>
+
+            </div>
+
+
+
+            <div class="summary-card">
+
+                <div class="summary-card-top">
+
+                    <div>
+
+                        <span>
+                            Best Job Match
+                        </span>
+
+                        <h2>
+                            <span id="jobMatch">92</span>
+                            <small>%</small>
+                        </h2>
+
+                    </div>
+
+                    <div class="summary-icon green-bg">
+
+                        <i class="fa-solid fa-briefcase"></i>
+
+                    </div>
+
+                </div>
+
+
+                <p class="summary-description">
+
+                    Data Analyst
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =========================================
+             MAIN GRID
+        ========================================== -->
+
+        <section class="dashboard-grid">
+
+
+            <!-- ATS ANALYSIS -->
+
+            <div class="dashboard-card ats-analysis-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Resume Performance
+                        </h3>
+
+                        <p>
+                            Your latest resume analysis
+                        </p>
+
+                    </div>
+
+                    <select id="scorePeriod">
+
+                        <option>
+                            Last 7 days
+                        </option>
+
+                        <option>
+                            Last 30 days
+                        </option>
+
+                        <option>
+                            Last 3 months
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="performance-content">
+
+
+                    <div class="large-score">
+
+                        <div class="large-score-circle">
+
+                            <div>
+
+                                <strong id="largeScore">
+                                    85
+                                </strong>
+
+                                <span>
+                                    /100
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                        <p>
+                            Excellent
+                        </p>
+
+                    </div>
+
+
+                    <div class="score-breakdown">
+
+                        <div class="breakdown-item">
+
+                            <div>
+
+                                <span>
+                                    ATS Compatibility
+                                </span>
+
+                                <strong>
+                                    90%
+                                </strong>
+
+                            </div>
+
+                            <div class="mini-progress">
+
+                                <div style="width:90%">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="breakdown-item">
+
+                            <div>
+
+                                <span>
+                                    Skills Match
+                                </span>
+
+                                <strong>
+                                    92%
+                                </strong>
+
+                            </div>
+
+                            <div class="mini-progress">
+
+                                <div style="width:92%">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="breakdown-item">
+
+                            <div>
+
+                                <span>
+                                    Keywords
+                                </span>
+
+                                <strong>
+                                    78%
+                                </strong>
+
+                            </div>
+
+                            <div class="mini-progress">
+
+                                <div style="width:78%">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="breakdown-item">
+
+                            <div>
+
+                                <span>
+                                    Formatting
+                                </span>
+
+                                <strong>
+                                    88%
+                                </strong>
+
+                            </div>
+
+                            <div class="mini-progress">
+
+                                <div style="width:88%">
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- JOB MATCH -->
+
+            <div class="dashboard-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Job Role Match
+                        </h3>
+
+                        <p>
+                            Based on your resume
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-arrow-up-right-from-square card-action"></i>
+
+                </div>
+
+
+                <div class="job-match-list" id="jobRoleMatchList">
+    </div>
+
+</div>
+
+
+                       
+
+
+
+            <!-- SKILLS -->
+
+            <div class="dashboard-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Skills Analysis
+                        </h3>
+
+                        <p>
+                            Skills detected in your resume
+                        </p>
+
+                    </div>
+
+                    <button class="text-btn">
+                        View All
+                    </button>
+
+                </div>
+
+
+                <div class="skills-container">
+
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+
+                            <span>
+                                SQL
+                            </span>
+
+                            <strong>
+                                95%
+                            </strong>
+
+                        </div>
+
+                        <div class="skill-bar">
+
+                            <div style="width:95%">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+
+                            <span>
+                                Excel
+                            </span>
+
+                            <strong>
+                                90%
+                            </strong>
+
+                        </div>
+
+                        <div class="skill-bar">
+
+                            <div style="width:90%">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+
+                            <span>
+                                Power BI
+                            </span>
+
+                            <strong>
+                                82%
+                            </strong>
+
+                        </div>
+
+                        <div class="skill-bar">
+
+                            <div style="width:82%">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+
+                            <span>
+                                Python
+                            </span>
+
+                            <strong>
+                                72%
+                            </strong>
+
+                        </div>
+
+                        <div class="skill-bar">
+
+                            <div style="width:72%">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="skill">
+
+                        <div class="skill-info">
+
+                            <span>
+                                Tableau
+                            </span>
+
+                            <strong>
+                                68%
+                            </strong>
+
+                        </div>
+
+                        <div class="skill-bar">
+
+                            <div style="width:68%">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- AI SUGGESTIONS -->
+
+            <div class="dashboard-card suggestions-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            AI Recommendations
+                        </h3>
+
+                        <p>
+                            Improve your resume score
+                        </p>
+
+                    </div>
+
+                    <div class="ai-small-icon">
+
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+
+                    </div>
+
+                </div>
+
+
+                <div class="suggestions-list">
+
+
+                    <div class="suggestion">
+
+                        <div class="suggestion-number">
+                            01
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Add more measurable achievements
+                            </strong>
+
+                            <p>
+                                Quantify your experience with
+                                numbers and results.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="suggestion">
+
+                        <div class="suggestion-number">
+                            02
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Improve keyword coverage
+                            </strong>
+
+                            <p>
+                                Add keywords related to your
+                                target Data Analyst role.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="suggestion">
+
+                        <div class="suggestion-number">
+                            03
+                        </div>
+
+                        <div>
+
+                            <strong>
+                                Strengthen your summary
+                            </strong>
+
+                            <p>
+                                Highlight your strongest skills
+                                in the professional summary.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RECENT ANALYSIS -->
+
+            <div class="dashboard-card recent-card">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h3>
+                            Recent Analysis
+                        </h3>
+
+                        <p>
+                            Your latest resume reports
+                        </p>
+
+                    </div>
+
+                    <button class="text-btn">
+                        View History
+                    </button>
+
+                </div>
+
+
+                <div class="recent-list">
+
+
+                    <div class="recent-item">
+
+                        <div class="recent-file-icon">
+
+                            <i class="fa-solid fa-file-pdf"></i>
+
+                        </div>
+
+                        <div class="recent-info">
+
+                            <strong>
+                                Vedika_Resume_2026.pdf
+                            </strong>
+
+                            <small>
+                                Today • 6:42 PM
+                            </small>
+
+                        </div>
+
+                        <div class="recent-score">
+                            85
+                        </div>
+
+                    </div>
+
+
+                    <div class="recent-item">
+
+                        <div class="recent-file-icon">
+
+                            <i class="fa-solid fa-file-pdf"></i>
+
+                        </div>
+
+                        <div class="recent-info">
+
+                            <strong>
+                                DataAnalyst_Resume.pdf
+                            </strong>
+
+                            <small>
+                                Yesterday • 4:15 PM
+                            </small>
+
+                        </div>
+
+                        <div class="recent-score">
+                            78
+                        </div>
+
+                    </div>
+
+
+                    <div class="recent-item">
+
+                        <div class="recent-file-icon">
+
+                            <i class="fa-solid fa-file-pdf"></i>
+
+                        </div>
+
+                        <div class="recent-info">
+
+                            <strong>
+                                Resume_Final.pdf
+                            </strong>
+
+                            <small>
+                                21 Aug • 11:32 AM
+                            </small>
+
+                        </div>
+
+                        <div class="recent-score">
+                            91
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="dashboard-footer">
+
+            <span>
+                © 2026 ResumeAI
+            </span>
+
+            <span>
+                AI-powered career intelligence
+            </span>
+
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="api.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>
